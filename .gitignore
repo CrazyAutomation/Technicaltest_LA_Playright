@@ -1,0 +1,8 @@
+node_modules/
+dist/
+test-results/
+reports/
+playwright-report/
+.env.local
+*.log
+package-lock.json
